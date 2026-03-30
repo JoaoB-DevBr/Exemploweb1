@@ -66,3 +66,26 @@ console.log(valor1 > 10 && valor2  < 10);
 console.log(valor2 <  100 || valor1 > 10);
 console.log(valor1 == valor2);
 console.log(valor2 === valor1);
+
+// exercício 1
+
+const p = 150; 
+
+const v = 0.10;
+
+const precoFinal = p - p * v;
+console.log("O preço final com desconto é", precoFinal)
+
+// exercício 2 
+
+const a = 20;
+const b = 10;
+console.log("O resultado é: ", a == 20 && b >= 10);
+
+// exercício 3
+const login = true;
+const token = true;
+if(login == true && token == true){
+    console.log("Transação realizada")
+}
+
